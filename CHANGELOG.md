@@ -6,6 +6,8 @@ verified, are in [docs/ASSESSMENT_LOG.md](docs/ASSESSMENT_LOG.md).
 
 ## Unreleased
 
+- README: the status section notes the latest weekly live smoke test (2 Dec 2026),
+  which matches the 16 Nov table.
 - README: a dated current-status table for the six sources.
 - The assessment record moved from this file to `docs/ASSESSMENT_LOG.md`;
   this file is now a conventional changelog.

@@ -19,6 +19,10 @@ live from my network on 16 Nov 2026 with `saudi-law-tracker scrape --dry-run`:
 | `citc` | unreachable from my network | Same pattern; last successful scrape 7 Nov 2026. |
 | `sama_circulars` | site down | The site returns an error page instead of data, as it has since 14 Sep 2026 (see below). |
 
+The weekly live smoke test on GitHub Actions, which runs from GitHub's network rather
+than mine, last ran on 2 Dec 2026 with the same result: `zatca_updates`, `mhrsd_labor`
+and `umm_al_qura` passed, and the other three are still listed as known down.
+
 ## Sources tracked
 
 Configured in [`config/sources.yaml`](config/sources.yaml). Defaults:
