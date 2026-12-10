@@ -54,6 +54,7 @@ here is what's needed; `saudi-law-tracker status` correctly reports it as
 
 ```
 config/sources.yaml            registry of what to scrape
+.claude/                       saudi-law-agent subagent; Claude Code skills (see CLAUDE.md)
 src/saudi_law_tracker/
   config.py                    settings (.env) + source loading
   models.py                    RegulatoryDocument, ScrapeResult
